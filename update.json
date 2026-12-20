@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "0.7.2",
-  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.7.2/NagyOBD-0.7.2-debug.apk",
-  "sha256": "3a9a055a78135ce7ebe5285bbe3277618e20d32bcaf697e978eedb135cb66067",
-  "releaseNotesHu": "Hibakód-olvasás Megszakítás gombja javítva, működő rész változatlan."
+  "versionCode": 33,
+  "versionName": "0.7.3",
+  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.7.3/NagyOBD-0.7.3-debug.apk",
+  "sha256": "d38543618b4c8e6250d938afd89c75543c93ca14c3d4a0985b2bc54fd949fca1",
+  "releaseNotesHu": "Adapter-újraszinkronizálás hozzáadva, működő rész változatlan."
 }
