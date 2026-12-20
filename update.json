@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "0.6.5",
-  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.6.5/NagyOBD-0.6.5-debug.apk",
-  "sha256": "a96ea2911adae237f4ac7e1e7f638c941ca03aacf9ce0f8072e6f43d5c698b05",
-  "releaseNotesHu": "Sürgős javítás: VW próba kikapcsolva, élő adat elsődleges, dizájn változatlan."
+  "versionCode": 26,
+  "versionName": "0.6.6",
+  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.6.6/NagyOBD-0.6.6-debug.apk",
+  "sha256": "261df9fa7066e3bd0f01e656f22f143c66fbb6f4a2be8bdad4782f90e33daf81",
+  "releaseNotesHu": "Hőmérséklet-mezők ellenőrzése, élő adat működik, dizájn változatlan."
 }
