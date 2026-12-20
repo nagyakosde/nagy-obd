@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "0.4.1",
-  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.4.1/NagyOBD-0.4.1-debug.apk",
-  "sha256": "de7299d80c3d1742868b7a9bb36c120ff386d3956cf3760bc05222c3b93a9793",
-  "releaseNotesHu": "Valósághű alkatrészképek minden hibakódhoz és bejegyzéshez, offline adattár, autóprofil és személyre szabott banner."
+  "versionCode": 6,
+  "versionName": "0.4.2",
+  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.4.2/NagyOBD-0.4.2-debug.apk",
+  "sha256": "9aa3d36a4674e8cc715ff3567747bd2471c43bcacf4f831263b0d7304487a157",
+  "releaseNotesHu": "Fordulatszám- és sebességjavítás valós Passat-teszt alapján, folyamatos élőadat-frissítés, őszinte hibakód-állapotjelzés."
 }
