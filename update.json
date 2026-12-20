@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "0.6.0",
-  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.6.0/NagyOBD-0.6.0-debug.apk",
-  "sha256": "dc6bf3000dae328873a6ba42d62f375060398646d6d2b5eef4826a07167ec795",
-  "releaseNotesHu": "VW család lépcső: mérőcsoport-katalógus és protokoll-besorolás, dizájn változatlan."
+  "versionCode": 21,
+  "versionName": "0.6.1",
+  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.6.1/NagyOBD-0.6.1-debug.apk",
+  "sha256": "59834770ea7ee30d7771098c34426b049abbb4d8e0e1ca2c5ee54fb6b4f6d35b",
+  "releaseNotesHu": "Csak olvasó VW próba egyetlen mérőcsoporttal, gyújtáson is, dizájn változatlan."
 }
