@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "0.5.5",
-  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.5.5/NagyOBD-0.5.5-debug.apk",
-  "sha256": "d15e07758c2c1dd7fdf87afc44409dedcc1b733633f6bbaccef0e65c44db6bc3",
-  "releaseNotesHu": "1.9 PD TDI jelvény AWX profilnál, dizájn változatlan."
+  "versionCode": 20,
+  "versionName": "0.6.0",
+  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.6.0/NagyOBD-0.6.0-debug.apk",
+  "sha256": "dc6bf3000dae328873a6ba42d62f375060398646d6d2b5eef4826a07167ec795",
+  "releaseNotesHu": "VW család lépcső: mérőcsoport-katalógus és protokoll-besorolás, dizájn változatlan."
 }
