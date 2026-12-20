@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "0.4.8",
-  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.4.8/NagyOBD-0.4.8-debug.apk",
-  "sha256": "27a90353bea14cf0a843e3b39c07c3681a5108822bd01c8af6a88a58d2f534a8",
-  "releaseNotesHu": "Jóváhagyott pontos rétegelt műszerfal neon fényívvel, minden élő adat egy panelen, hiányzó adatnál - jel."
+  "versionCode": 13,
+  "versionName": "0.4.9",
+  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.4.9/NagyOBD-0.4.9-debug.apk",
+  "sha256": "aeb24fe63d8cdde82a700bab46055287bb955b0f6f8fcbd9e21470c2fda61a91",
+  "releaseNotesHu": "Frissítés gomb a fejlécben jelvénnyel, pontos rétegelt műszerfal neon fényívvel, hiányzó adatnál - jel."
 }
