@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "0.5.0",
-  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.5.0/NagyOBD-0.5.0-debug.apk",
-  "sha256": "12140eb16409eb5bf71e4471bd3f43c947f8e8a2101a6edbec8f4670ab7e12d2",
-  "releaseNotesHu": "Modernebb, lebegő alsó navigáció nagy ikonokkal és feliratokkal, frissítés gomb a fejlécben."
+  "versionCode": 15,
+  "versionName": "0.5.1",
+  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.5.1/NagyOBD-0.5.1-debug.apk",
+  "sha256": "9eda3c13eda71087a4a0f33f9b842f84a37370aac5c7af94f6f588f6165ebd55",
+  "releaseNotesHu": "Élőadat-kapcsolat helyreállítása: automatikus újrapróbálás ISO 9141-2 protokollal."
 }
