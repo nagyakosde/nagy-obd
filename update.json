@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "0.6.8",
-  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.6.8/NagyOBD-0.6.8-debug.apk",
-  "sha256": "7f20ece692c34e1f9a0cc86f3d6b84c356cf030aef1da872fc30183fcd3df6a5",
-  "releaseNotesHu": "Hibakód-olvasás megszakítása és téves adatok javítása, működő rész változatlan."
+  "versionCode": 30,
+  "versionName": "0.7.0",
+  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.7.0/NagyOBD-0.7.0-debug.apk",
+  "sha256": "55244735f8afbdc55a585751176bf3bc034cf2bf4158ed44173f2727653a8d9d",
+  "releaseNotesHu": "Hibakód-olvasás megszakítása megerősítve, működő rész változatlan."
 }
