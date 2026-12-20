@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "0.5.2",
-  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.5.2/NagyOBD-0.5.2-debug.apk",
-  "sha256": "543f3e95361e71dd377b4c468762dedb0196229633b8beb681cf029cc8f0155b",
-  "releaseNotesHu": "Élőadat-lekérdezés fél másodpercenként, automatikus kapcsolat-helyreállítással."
+  "versionCode": 17,
+  "versionName": "0.5.3",
+  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.5.3/NagyOBD-0.5.3-debug.apk",
+  "sha256": "7763d7c1d56d1f7d1e81b12cfbc076bbf3cdda7df82b171edf02dade47be0313",
+  "releaseNotesHu": "Élőadat-hihetőség: FF helykitöltő kiszűrése, adaptív lassítás NO DATA esetén."
 }
