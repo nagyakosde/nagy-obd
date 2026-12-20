@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "0.7.3",
-  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.7.3/NagyOBD-0.7.3-debug.apk",
-  "sha256": "d38543618b4c8e6250d938afd89c75543c93ca14c3d4a0985b2bc54fd949fca1",
-  "releaseNotesHu": "Adapter-újraszinkronizálás hozzáadva, működő rész változatlan."
+  "versionCode": 34,
+  "versionName": "0.7.4",
+  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.7.4/NagyOBD-0.7.4-debug.apk",
+  "sha256": "4917f1b1a1eb059dcc5f16ab0e69d34e873b90520774e3d1cc74db3204597fdc",
+  "releaseNotesHu": "Teljes szerkezeti ellenőrzés és javítások, működő rész változatlan."
 }
