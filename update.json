@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "0.6.1",
-  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.6.1/NagyOBD-0.6.1-debug.apk",
-  "sha256": "59834770ea7ee30d7771098c34426b049abbb4d8e0e1ca2c5ee54fb6b4f6d35b",
-  "releaseNotesHu": "Csak olvasó VW próba egyetlen mérőcsoporttal, gyújtáson is, dizájn változatlan."
+  "versionCode": 22,
+  "versionName": "0.6.2",
+  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.6.2/NagyOBD-0.6.2-debug.apk",
+  "sha256": "36584b58d9c215e24f820272a4c233f927c38756c57efaf363830280060e7467",
+  "releaseNotesHu": "Második csak olvasó VW próba három beállításváltozattal, gyújtáson is, dizájn változatlan."
 }
