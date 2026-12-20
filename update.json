@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "0.6.6",
-  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.6.6/NagyOBD-0.6.6-debug.apk",
-  "sha256": "261df9fa7066e3bd0f01e656f22f143c66fbb6f4a2be8bdad4782f90e33daf81",
-  "releaseNotesHu": "Hőmérséklet-mezők ellenőrzése, élő adat működik, dizájn változatlan."
+  "versionCode": 27,
+  "versionName": "0.6.7",
+  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.6.7/NagyOBD-0.6.7-debug.apk",
+  "sha256": "f5276a28fab5a450a2454bcfb508b1152aab26e389ddf32511d74a074a5177aa",
+  "releaseNotesHu": "Szívócső- és töltőnyomás külön ágon, kézi próba, működő rész változatlan."
 }
