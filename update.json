@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "0.7.6",
-  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.7.6/NagyOBD-0.7.6-debug.apk",
-  "sha256": "00c6d9079440b6872cbd50159feaf1e928912a073ba28a5105e48fd0a55639ad",
-  "releaseNotesHu": "Jóváhagyott műszerfal-alaplemez beépítve, működő rész változatlan."
+  "versionCode": 37,
+  "versionName": "0.7.7",
+  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.7.7/NagyOBD-0.7.7-debug.apk",
+  "sha256": "d6ca007ce6f56aa375fcf2b1b635fc26432ca6b5465650134c01dac8a7427331",
+  "releaseNotesHu": "Frissítés-érzékelés megerősítve, működő rész változatlan."
 }
