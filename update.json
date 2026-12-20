@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "0.7.1",
-  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.7.1/NagyOBD-0.7.1-debug.apk",
-  "sha256": "06183a089909d8939b8175ebf5a4d9ff2ef99fc70ff2f9c4a8a5a9b65c7613f8",
-  "releaseNotesHu": "Fejléc, régi értékek és Bluetooth-újracsatlakozás javítása, működő rész változatlan."
+  "versionCode": 32,
+  "versionName": "0.7.2",
+  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.7.2/NagyOBD-0.7.2-debug.apk",
+  "sha256": "3a9a055a78135ce7ebe5285bbe3277618e20d32bcaf697e978eedb135cb66067",
+  "releaseNotesHu": "Hibakód-olvasás Megszakítás gombja javítva, működő rész változatlan."
 }
