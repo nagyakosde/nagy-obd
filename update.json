@@ -1,0 +1,7 @@
+{
+  "versionCode": 5,
+  "versionName": "0.4.1",
+  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.4.1/NagyOBD-0.4.1-debug.apk",
+  "sha256": "de7299d80c3d1742868b7a9bb36c120ff386d3956cf3760bc05222c3b93a9793",
+  "releaseNotesHu": "Valósághű alkatrészképek minden hibakódhoz és bejegyzéshez, offline adattár, autóprofil és személyre szabott banner."
+}
