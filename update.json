@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "0.5.3",
-  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.5.3/NagyOBD-0.5.3-debug.apk",
-  "sha256": "7763d7c1d56d1f7d1e81b12cfbc076bbf3cdda7df82b171edf02dade47be0313",
-  "releaseNotesHu": "Élőadat-hihetőség: FF helykitöltő kiszűrése, adaptív lassítás NO DATA esetén."
+  "versionCode": 18,
+  "versionName": "0.5.4",
+  "apkUrl": "https://github.com/nagyakosde/nagy-obd/releases/download/v0.5.4/NagyOBD-0.5.4-debug.apk",
+  "sha256": "9c452f68dada732caa939df7834dedd4c04e246c7e902db813419da1d738c119",
+  "releaseNotesHu": "AWX motorkód a profilban, élőadat-hihetőség és adaptív lassítás."
 }
